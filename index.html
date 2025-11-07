@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokeSort</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>PokeApi</h1>
+        </div>
+    </header>
+    <main>
+        <nav>
+            <form id="sort-form">
+                <h4>Sort By:</h4>
+                <label for="id">id: </label>
+                <input type="radio" name="sort" value="id" id="id" checked>
+                <label for="name">name: </label>
+                <input type="radio" name="sort" value="name" id="name">
+                <label for="hp">hp: </label>
+                <input type="radio" name="sort" value="hp" id="hp">
+                <label for="attack">attack: </label>
+                <input type="radio" name="sort" value="attack" id="attack">
+                <label for="defense">defense: </label>
+                <input type="radio" name="sort" value="defense" id="defense">
+                <h4>Order:</h4>
+                <label for="upsc">from smallest to biggest: </label>
+                <input type="radio" name="order" value="upsc" id="upsc" checked>
+                <label for="desc">from biggest to smallest: </label>
+                <input type="radio" name="order" value="desc" id="desc">
+            </form>
+        </nav>
+        <div id="results">
+
+        </div>
+    </main>
+</body>
+<script src="script.js"></script>
+</html>
